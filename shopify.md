@@ -42,5 +42,6 @@
 - Shopify Developer Blog: <https://www.shopify.com/partners/blog>
 - Shopify Developer Changelog: <https://shopify.dev/changelog>
 - Shopify Developer Forums: <https://community.shopify.dev/>
+- Shopify App Review Triage Guide: <https://alfredtech2026.github.io/shopify-app-review-brief/guides/shopify-app-review-triage.html?utm_source=shopdev-alliance&utm_medium=resource-directory&utm_campaign=inbound-validation> - P0-P3 severity rubric, weekly workflow, and copyable brief template for app teams.
 - Liquid Weekly Newsletter: <https://liquidweekly.com/>
 - BFS Devs: <https://bfsdevs.com/>
